@@ -69,7 +69,7 @@ const PROBLEMS = {
                 description: "15 apples = 3x + 12€, where x = 5€. What is the price of 1 apple?",
                 correctAnswer: 1.8,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "apple_hard_02",
@@ -78,7 +78,7 @@ const PROBLEMS = {
                 description: "20 apples = 4y - 8€, where y = 10€. What is the price of 1 apple?",
                 correctAnswer: 1.6,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     },
@@ -150,7 +150,7 @@ const PROBLEMS = {
                 description: "10 loaves = 2y + 8€, where y = 6€. What is the price of 1 loaf?",
                 correctAnswer: 2,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "bread_hard_02",
@@ -159,7 +159,7 @@ const PROBLEMS = {
                 description: "12 loaves = 5z - 10€, where z = 8€. What is the price of 1 loaf?",
                 correctAnswer: 2.5,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     },
@@ -231,7 +231,7 @@ const PROBLEMS = {
                 description: "12 bottles = 4z - 8€, where z = 10€. What is the price of 1 bottle?",
                 correctAnswer: 2.67,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "milk_hard_02",
@@ -240,7 +240,7 @@ const PROBLEMS = {
                 description: "15 bottles = 3w + 15€, where w = 10€. What is the price of 1 bottle?",
                 correctAnswer: 3,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     },
@@ -312,7 +312,7 @@ const PROBLEMS = {
                 description: "8 blocks = 3w + 10€, where w = 10€. What is the price of 1 block?",
                 correctAnswer: 5,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "cheese_hard_02",
@@ -321,7 +321,7 @@ const PROBLEMS = {
                 description: "10 blocks = 4k - 20€, where k = 15€. What is the price of 1 block?",
                 correctAnswer: 4,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     },
@@ -393,7 +393,7 @@ const PROBLEMS = {
                 description: "20 tomatoes = 2k - 5€, where k = 10€. What is the price of 1 tomato?",
                 correctAnswer: 0.75,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "tomato_hard_02",
@@ -402,7 +402,7 @@ const PROBLEMS = {
                 description: "24 tomatoes = 5m - 8€, where m = 4€. What is the price of 1 tomato?",
                 correctAnswer: 0.5,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     },
@@ -474,7 +474,7 @@ const PROBLEMS = {
                 description: "16 bananas = 3m - 4€, where m = 6€. What is the price of 1 banana?",
                 correctAnswer: 0.875,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             },
             {
                 id: "banana_hard_02",
@@ -483,7 +483,7 @@ const PROBLEMS = {
                 description: "20 bananas = 2n + 5€, where n = 7.50€. What is the price of 1 banana?",
                 correctAnswer: 1,
                 reward: 20,
-                timeLimit: 33
+                timeLimit: 21
             }
         ]
     }
