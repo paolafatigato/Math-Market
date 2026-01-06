@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Math Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SETUP SCREEN -->
+    <div id="setupScreen" class="screen">
+        <div class="container">
+            <h1 class="main-title">🛒 Shopping Math Game - Team Setup</h1>
+            
+            <div id="teamsContainer" class="teams-grid"></div>
+            
+            <div class="center-buttons">
+                <button id="addTeamBtn" class="btn btn-blue btn-large">+ Add Team</button>
+                <button id="startGameBtn" class="btn btn-green btn-xl">Start Game →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="screen hidden">
+        <div class="container">
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+                <div class="scoreboard-header">
+                    <h2>Scoreboard</h2>
+                    <button id="toggleEditMoneyBtn" class="btn btn-gray">Edit Money</button>
+                </div>
+                <div id="scoreboardTeams" class="scoreboard-grid"></div>
+            </div>
+
+            <!-- Current Turn Indicator -->
+            <div id="currentTurnBanner" class="current-turn-banner">
+                Current Turn: <span id="currentTeamName"></span>
+            </div>
+
+            <!-- Market Area -->
+            <div id="marketArea" class="market-area">
+                <h3>Select a Product</h3>
+                <div id="productsGrid" class="products-grid"></div>
+            </div>
+
+            <!-- Role-play Panel -->
+            <div id="roleplayPanel" class="panel hidden">
+                <div id="roleplayProductIcon" class="product-icon-large"></div>
+                <h3 id="roleplayTitle" class="panel-title">Oral Role-Play</h3>
+                
+                <div class="roleplay-steps">
+                    <div class="roleplay-step step-blue">
+                        <div class="step-text">1. Greetings</div>
+                        <div class="player-assignment">→ Player <span id="player1"></span></div>
+                    </div>
+                    
+                    <div class="roleplay-step step-green">
+                        <div class="step-text">2. Ask about the product</div>
+                        <div class="player-assignment">→ Player <span id="player2"></span></div>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button id="englishOkBtn" class="btn btn-green btn-xl">English OK ✓</button>
+                    <button id="englishNotOkBtn" class="btn btn-red btn-xl">English not OK ✗</button>
+                </div>
+            </div>
+
+            <!-- Difficulty Selection -->
+            <div id="difficultyPanel" class="panel hidden">
+                <div id="difficultyProductIcon" class="product-icon-large"></div>
+                <h3 class="panel-title">Choose Difficulty</h3>
+                
+                <div class="difficulty-grid">
+                    <button class="difficulty-card difficulty-easy" data-difficulty="easy">
+                        <div class="difficulty-title">Easy</div>
+                        <div class="difficulty-info">Reward: €5</div>
+                        <div class="difficulty-info">Time: 45s</div>
+                    </button>
+                    
+                    <button class="difficulty-card difficulty-medium" data-difficulty="medium">
+                        <div class="difficulty-title">Medium</div>
+                        <div class="difficulty-info">Reward: €10</div>
+                        <div class="difficulty-info">Time: 90s</div>
+                    </button>
+                    
+                    <button class="difficulty-card difficulty-hard" data-difficulty="hard">
+                        <div class="difficulty-title">Hard</div>
+                        <div class="difficulty-info">Reward: €20</div>
+                        <div class="difficulty-info">Time: 120s</div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Problem Panel -->
+            <div id="problemPanel" class="panel hidden">
+                <div class="problem-header">
+                    <div id="problemProductIcon" class="product-icon-medium"></div>
+                    <div id="timerDisplay" class="timer">⏱️ <span id="timeLeft">0</span>s</div>
+                </div>
+                
+                <h3 class="panel-title">Solve the Problem:</h3>
+                
+                <div id="problemDescription" class="problem-box"></div>
+                
+                <div class="answer-section">
+                    <label class="answer-label">Your Answer (€):</label>
+                    <input type="number" id="answerInput" class="answer-input" step="0.01" placeholder="Enter price...">
+                </div>
+                
+                <button id="submitAnswerBtn" class="btn btn-green btn-xl full-width">Submit Answer</button>
+            </div>
+
+            <!-- Bonus Panel -->
+            <div id="bonusPanel" class="panel hidden">
+                <div class="bonus-icon">🎉</div>
+                <h3 class="panel-title bonus-title">Correct! Bonus Round - Double Your Reward!</h3>
+                
+                <div class="bonus-reward">
+                    <div class="bonus-current">Current Reward: €<span id="currentReward">0</span></div>
+                    <div class="bonus-possible">Possible Reward: €<span id="possibleReward">0</span></div>
+                </div>
+                
+                <div class="roleplay-steps">
+                    <div class="roleplay-step step-purple">
+                        <div class="step-text">1. Explain the math process in English</div>
+                        <div class="player-assignment">→ Player <span id="player3"></span></div>
+                    </div>
+                    
+                    <div class="roleplay-step step-blue">
+                        <div class="step-text">2. Say thanks and goodbyes</div>
+                        <div class="player-assignment">→ Player <span id="player4"></span></div>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button id="bonusOkBtn" class="btn btn-green btn-xl">Bonus OK - Double! ✓</button>
+                    <button id="bonusNotOkBtn" class="btn btn-orange btn-xl">Skip Bonus ✗</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="problems.js"></script>
+    <script src="script.js"></script>
+
+    <footer class="site-footer">
+  Ms Fatigato
+    </footer>
+
+
+</body>
+</html>
